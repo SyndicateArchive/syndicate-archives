@@ -1,100 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Syndicate Archives</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Syndicate Archives</title>
 
-    <style>
-        body {
-            background-color: #0d1117;
-            color: #e6edf3;
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-        }
+<style>
+body {
+    margin: 0;
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-        header {
-            background-color: #161b22;
-            padding: 20px;
-            text-align: center;
-            border-bottom: 1px solid #30363d;
-        }
+header {
+    background-color: #161b22;
+    border-bottom: 3px solid #58a6ff;
+    padding: 30px;
+    text-align: center;
+}
 
-        h1 {
-            color: #58a6ff;
-        }
+header h1 {
+    margin: 0;
+    color: #58a6ff;
+    font-size: 3rem;
+}
 
-        .container {
-            max-width: 1000px;
-            margin: auto;
-            padding: 30px;
-        }
+header p {
+    color: #8b949e;
+    margin-top: 10px;
+}
 
-        .card {
-            background: #161b22;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            border: 1px solid #30363d;
-        }
+nav {
+    background-color: #161b22;
+    text-align: center;
+    padding: 15px;
+}
 
-        a {
-            color: #58a6ff;
-            text-decoration: none;
-        }
+nav a {
+    color: #58a6ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
 
-        a:hover {
-            text-decoration: underline;
-        }
+nav a:hover {
+    color: white;
+}
 
-        input {
-            width: 100%;
-            padding: 12px;
-            margin-top: 15px;
-            background: #21262d;
-            color: white;
-            border: 1px solid #30363d;
-            border-radius: 6px;
-        }
-    </style>
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.warning {
+    border-left: 6px solid #f85149;
+}
+
+.warning h2 {
+    color: #f85149;
+}
+
+.searchbox {
+    width: 100%;
+    padding: 14px;
+    background-color: #0d1117;
+    color: white;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.subject {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.subject h3 {
+    color: #58a6ff;
+    margin-top: 0;
+}
+
+.footer {
+    text-align: center;
+    color: #8b949e;
+    padding: 30px;
+}
+
+.status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.status-box {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.status-number {
+    font-size: 1.8rem;
+    color: #58a6ff;
+    font-weight: bold;
+}
+</style>
 </head>
+
 <body>
 
 <header>
     <h1>THE SYNDICATE ARCHIVES</h1>
-    <p>Unofficial Dungeon Crawler Carl Lore Database</p>
+    <p>An Unofficial Dungeon Crawler Carl Lore Database</p>
 </header>
+
+<nav>
+    <a href="#">HOME</a>
+    <a href="#">CHARACTERS</a>
+    <a href="#">FACTIONS</a>
+    <a href="#">CORPORATIONS</a>
+    <a href="#">ITEMS</a>
+    <a href="#">FLOORS</a>
+</nav>
 
 <div class="container">
 
-    <div class="card">
-        <h2>Syndicate Search</h2>
-        <input type="text" placeholder="Search coming soon...">
-    </div>
-
-    <div class="card">
-        <h2>Featured Characters</h2>
-
-        <ul>
-            <li><strong>Carl</strong> - Human crawler and agent provocateur.</li>
-            <li><strong>Princess Donut</strong> - Award-winning feline crawler.</li>
-            <li><strong>Mordecai</strong> - Former crawler and guide.</li>
-        </ul>
-    </div>
-
-    <div class="card">
-        <h2>Archive Status</h2>
+    <div class="card warning">
+        <h2>WARNING</h2>
 
         <p>
-            Welcome to The Syndicate Archives.
-            This project aims to become a comprehensive lore database
-            for Dungeon Crawler Carl characters, factions, gods,
-            corporations, items, achievements, and dungeon history.
+            Unauthorized access to Syndicate intelligence records may result in fines,
+            imprisonment, involuntary sponsorship agreements, memory editing,
+            or spontaneous disintegration.
         </p>
-
     </div>
 
+    <div class="card">
+        <h2>Search Records</h2>
+
+        <input class="searchbox"
+               type="text"
+               placeholder="Search functionality coming soon...">
+    </div>
+
+    <div class="card">
+        <h2>Database Status</h2>
+
+        <div class="status-grid">
+            <div class="status-box">
+                <div class="status-number">3</div>
+                Characters
+            </div>
+
+            <div class="status-box">
+                <div class="status-number">0</div>
+                Factions
+            </div>
+
+            <div class="status-box">
+                <div class="status-number">0</div>
+                Corporations
+            </div>
+
+            <div class="status-box">
+                <div class="status-number">0</div>
+                Items
+            </div>
+
+            <div class="status-box">
+                <div class="status-number">0</div>
+                Floors
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Featured Subjects</h2>
+
+        <div class="subject">
+            <h3>CARL</h3>
+            <p><strong>Status:</strong> Active</p>
+            <p><strong>Species:</strong> Human</p>
+            <p><strong>Threat Assessment:</strong> Extreme</p>
+        </div>
+
+        <div class="subject">
+            <h3>PRINCESS DONUT</h3>
+            <p><strong>Status:</strong> Active</p>
+            <p><strong>Species:</strong> Persian Cat</p>
+            <p><strong>Threat Assessment:</strong> Significant</p>
+        </div>
+
+        <div class="subject">
+            <h3>MORDECAI</h3>
+            <p><strong>Status:</strong> Active Guide</p>
+            <p><strong>Classification:</strong> Former Crawler</p>
+            <p><strong>Threat Assessment:</strong> Monitored</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Archive Purpose</h2>
+
+        <p>
+            The Syndicate Archives is an unofficial Dungeon Crawler Carl fan project
+            focused on cataloging crawlers, factions, corporations, floors, gods,
+            items, achievements, sponsors, and major historical events.
+        </p>
+
+        <p>
+            Records are cross-referenced wherever possible. Expect spoilers for all
+            published books.
+        </p>
+    </div>
+
+</div>
+
+<div class="footer">
+    ACCESS LEVEL: PUBLIC RELEASE
 </div>
 
 </body>
