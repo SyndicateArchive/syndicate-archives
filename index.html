@@ -200,6 +200,16 @@ nav a:hover {
     </p>
 
 </div>
+
+<div class="card">
+
+    <h2>INCIDENT ADVISORY</h2>
+
+    <p id="incident">
+        Loading advisory...
+    </p>
+
+</div>
     
 <div class="card">
 
@@ -325,6 +335,30 @@ const randomNotice =
 document.getElementById("notice").textContent =
     randomNotice;
 
+const incidents = [
+
+"INCIDENT ADVISORY #4417: Subject CRL-001 has again exceeded approved levels of unpredictability. A committee has been formed.",
+
+"INCIDENT ADVISORY #8821: Several reports of crawlers urinating outside of approved locations have been reported. Discipline measures are being workshopped.'",
+
+"INCIDENT ADVISORY #1137: Questions regarding recent AI behavior remain under review. Several committee members have reported receiving inappropriate DMs from the System AI.",
+
+"INCIDENT ADVISORY #5510: Subject DNT-001 has successfully influenced additional oversight personnel. Threat assessments have been revised.",
+
+"INCIDENT ADVISORY #7744: Administrative workload associated with Subject CRL-001 continues to exceed projections.",
+
+"INCIDENT ADVISORY #3021: Current sponsorship disputes exceed forecasted levels by 240 percent. Responsible parties remain disputed.",
+
+"INCIDENT ADVISORY #9188: Syndicate intelligence reports suggest informant subject Odette may be compromised and bears close monitoring."
+
+];
+
+const randomIncident =
+    incidents[Math.floor(Math.random() * incidents.length)];
+
+document.getElementById("incident").textContent =
+    randomIncident;
+    
 </script>
     
 </body>
