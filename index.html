@@ -193,6 +193,16 @@ nav a:hover {
 
 <div class="card">
 
+    <h2>ADMINISTRATIVE NOTICE</h2>
+
+    <p id="notice">
+        Loading notice...
+    </p>
+
+</div>
+    
+<div class="card">
+
     <h2>ARCHIVE DIRECTORY</h2>
 
     <p>
@@ -289,5 +299,31 @@ nav a:hover {
     ACCESS LEVEL: PUBLIC RELEASE
 </div>
 
+<script>
+
+const notices = [
+"The Syndicate reminds visitors that statistical anomalies should not be considered role models.",
+
+"Continued review of records associated with Subject CRL-001 may result in unrealistic expectations regarding crawler survivability.",
+
+"Possession of unauthorized publications remains prohibited despite widespread noncompliance.",
+
+"Several events described within these records should not have been possible under approved dungeon operating procedures. The system AI is likely deranged.",
+
+"The Syndicate is not responsible for decisions made after consulting archive records.",
+
+"The Syndicate stresses the importance of fair play and the humane treatment of cats, mostly.",
+
+"Current litigation regarding unauthorized publications remains ongoing."
+];
+
+const randomNotice =
+    notices[Math.floor(Math.random() * notices.length)];
+
+document.getElementById("notice").textContent =
+    randomNotice;
+
+</script>
+    
 </body>
 </html>
